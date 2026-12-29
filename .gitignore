@@ -1,0 +1,36 @@
+# Personal contact databases (NEVER commit or upload!)
+contacts.db
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Secrets and local environment files (NEVER commit or upload!)
+.streamlit/secrets.toml
+.env
+.env.*
+*.pem
+*.key
+
+# Unrelated personal files in the local workspace
+c_programs/
+*.pdf
+*.mp4
+*.exe
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
